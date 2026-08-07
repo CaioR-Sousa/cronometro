@@ -1,0 +1,134 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: "Inter", sans-serif;
+
+    background: linear-gradient(135deg, #111827, #1f2937);
+
+}
+
+main {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+.container {
+    width: 100%;
+    max-width: 400px;
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-direction: column;
+
+    padding: 30px;
+    border-radius: 20px;
+
+    background: #1f2937;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, .35);
+
+
+}
+
+
+#cronometro {
+    margin: 0;
+    width: 100%;
+    height: 180px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: clamp(4rem, 10vw, 6rem);
+    font-family: "Orbitron", sans-serif;
+
+    background: #000;
+    color: #ef4444;
+
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .2);
+
+    font-variant-numeric: tabular-nums;
+
+
+}
+
+.acoes {
+    display: flex;
+    gap: 12px;
+    width: 100%;
+
+}
+
+.botao {
+    flex: 1;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: .2s;
+    color: wheat;
+    padding: 20px;
+    border: none;
+
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+
+.botao:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, .25);
+}
+
+.botao:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+}
+
+#btnIniciar {
+    background-color: #16a34a;
+}
+
+#btnPausar {
+    background-color: #2563eb;
+}
+
+#btnReiniciar {
+    background-color: #dc2626;
+}
+
+#btnVolta {
+    width: 100%;
+    color: black;
+}
+
+#listaVoltas {
+    width: 100%;
+    list-style: none;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#listaVoltas li {
+    background: #374151;
+    color: white;
+
+    padding: 12px 16px;
+
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: space-between;
+}
